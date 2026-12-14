@@ -1,19 +1,22 @@
+body {
+    font-size: 20px;
+}
 h1 {
-  color: red;
+    color: red;
+    text-align: center;
+    font-size: 2em;
+} 
+
+h3 {
+    color: blue;
+    font-size: 1.2em;
 }
 
-a {
-  color: yellowgreen;
-}
 
-div:first-of-type {
+article:not(:last-of-type) p {
   background-color: lightgray;
 }
-
-div:nth-of-type(2) {
-  text-align: right;
-}
-
-div:nth-of-type(2) p {
-  font-size: 2em;
+strong {
+    color: yellowgreen;
+    font-weight: normal;
 }
