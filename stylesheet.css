@@ -1,0 +1,22 @@
+body {
+    font-size: 20px;
+}
+h1 {
+    color: red;
+    text-align: center;
+    font-size: 2em;
+} 
+
+h3 {
+    color: blue;
+    font-size: 1.2em;
+}
+
+
+article:not(:last-of-type) p {
+  background-color: lightgray;
+}
+strong {
+    color: yellowgreen;
+    font-weight: normal;
+}
